@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "helden",
+  "version": "3.0.0",
+  "name": "Helden 3",
+  "description": "Hero class system inspired by the Helden project: choose a hero class, gain passive effects and trigger active abilities.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.helden.helden3.HeldenMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
